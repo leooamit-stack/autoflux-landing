@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AutoFlux - Automated Market Intelligence</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <style>
+        body {
+            background: #0d1117;
+            color: #e5e7eb;
+            font-family: 'Inter', sans-serif;
+            overflow-x: hidden;
+        }
+
+        /* ANIMACIÓN ONDA AI */
+        .ai-wave {
+            position: absolute;
+            top: -150px;
+            left: 0;
+            width: 200%;
+            height: 400px;
+            background: linear-gradient(90deg, rgba(10, 107, 255, 0.35), rgba(0, 179, 255, 0.3), rgba(10, 107, 255, 0.35));
+            filter: blur(120px);
+            animation: waveMove 12s infinite linear;
+        }
+
+        @keyframes waveMove {
+            0% {
+                transform: translateX(-25%);
+            }
+
+            50% {
+                transform: translateX(25%);
+            }
+
+            100% {
+                transform: translateX(-25%);
+            }
+        }
+
+        /* BOTONES GLOW */
+        .btn-glow {
+            background: linear-gradient(90deg, #0A6BFF, #00B2FF);
+            box-shadow: 0 0 20px rgba(10, 107, 255, 0.55);
+            transition: 0.3s;
+        }
+
+        .btn-glow:hover {
+            transform: scale(1.05);
+            box-shadow: 0 0 30px rgba(10, 107, 255, 0.8);
+        }
+
+        /* CARD GLASS */
+        .glass {
+            background: rgba(255, 255, 255, 0.06);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border-radius: 18px;
+            transition: 0.3s;
+        }
+
+        .glass:hover {
+            transform: translateY(-6px);
+            border-color: rgba(10, 107, 255, 0.4);
+            box-shadow: 0 0 25px rgba(10, 107, 255, 0.3);
+        }
+
+        .gradient-text {
+            background: linear-gradient(90deg, #0A6BFF, #00D4FF);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- BACKGROUND ANIMADO -->
+    <div class="ai-wave"></div>
+
+    <!-- NAVBAR -->
+    <header class="py-6 px-8 flex justify-between items-center relative z-10">
+        <div class="flex items-center gap-3">
+            <img src="autoflux-logo.png" class="w-12 drop-shadow-xl">
+            <span class="text-2xl font-bold gradient-text">AutoFlux</span>
+        </div>
+        <button class="px-6 py-2 btn-glow text-white rounded-lg font-semibold">
+            Ingresar
+        </button>
+    </header>
+
+    <!-- HERO -->
+    <section class="text-center py-36 px-6 relative z-10">
+        <h1 class="text-6xl md:text-7xl font-extrabold gradient-text drop-shadow-lg">
+            Generá un flujo constante de ingresos
+        </h1>
+        <p class="text-gray-300 text-xl md:text-2xl max-w-3xl mx-auto mt-6">
+            Inteligencia automática que detecta oportunidades y publica en MercadoLibre mientras vos dormís.
+        </p>
+
+        <div class="mt-12 flex justify-center gap-6">
+            <button class="px-12 py-4 btn-glow text-white text-xl font-semibold rounded-xl">
+                Comenzar ahora
+            </button>
+            <button class="px-12 py-4 border border-blue-500 text-blue-400 text-xl font-semibold rounded-xl hover:bg-blue-500/20 transition">
+                Ver demo
+            </button>
+        </div>
+    </section>
+
+    <!-- QUE ES AUTOFLUX -->
+    <section class="py-24 px-10 max-w-6xl mx-auto text-center relative z-10">
+        <h2 class="text-5xl font-bold gradient-text mb-12">¿Qué es AutoFlux?</h2>
+
+        <div class="grid md:grid-cols-3 gap-10 mt-10">
+            <div class="glass p-8">
+                <h3 class="text-2xl font-bold mb-3 text-blue-400">🤖 Automatización total</h3>
+                <p class="text-gray-300">AutoFlux hace el escaneo, análisis y publicación 24/7 sin intervención humana.</p>
+            </div>
+
+            <div class="glass p-8">
+                <h3 class="text-2xl font-bold mb-3 text-blue-400">📊 Análisis en tiempo real</h3>
+                <p class="text-gray-300">Compara precios, calcula margen real y detecta oportunidades rentables.</p>
+            </div>
+
+            <div class="glass p-8">
+                <h3 class="text-2xl font-bold mb-3 text-blue-400">💸 Publicación automática</h3>
+                <p class="text-gray-300">Crea publicaciones optimizadas con fotos, precio ideal y ajustes dinámicos.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- COMO FUNCIONA -->
+    <section class="py-28 px-10 bg-gray-900/40 relative z-10">
+        <h2 class="text-5xl font-bold gradient-text text-center mb-20">¿Cómo funciona AutoFlux?</h2>
+
+        <div class="grid md:grid-cols-3 gap-16 max-w-6xl mx-auto text-center">
+
+            <div>
+                <div class="text-6xl mb-4">🔍</div>
+                <h3 class="text-2xl font-semibold mb-3">1. Escaneo inteligente</h3>
+                <p class="text-gray-300">Analiza miles de productos en AliExpress, Amazon y proveedores locales.</p>
+            </div>
+
+            <div>
+                <div class="text-6xl mb-4">⚖️</div>
+                <h3 class="text-2xl font-semibold mb-3">2. Compara con MercadoLibre</h3>
+                <p class="text-gray-300">Verifica precios, competencia y calcula ganancias reales.</p>
+            </div>
+
+            <div>
+                <div class="text-6xl mb-4">🚀</div>
+                <h3 class="text-2xl font-semibold mb-3">3. Publicación automática</h3>
+                <p class="text-gray-300">AutoFlux publica automáticamente y ajusta precios en tiempo real.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- PLANES -->
+    <section class="py-24 px-10 max-w-6xl mx-auto relative z-10">
+
+        <h2 class="text-5xl gradient-text font-bold text-center mb-20">Planes & Precios</h2>
+
+        <div class="grid md:grid-cols-3 gap-12">
+
+            <!-- Starter -->
+            <div class="glass p-10 text-center">
+                <h3 class="text-3xl font-bold mb-3">Starter</h3>
+                <p class="text-4xl font-extrabold text-blue-400 mb-6">$14.99 <span class="text-sm text-gray-400">/mes</span></p>
+                <ul class="text-gray-300 mb-6 space-y-2">
+                    <li>20 publicaciones automáticas</li>
+                    <li>Scanner básico</li>
+                    <li>Notificaciones</li>
+                </ul>
+                <button class="w-full py-3 btn-glow rounded-lg font-semibold">Elegir plan</button>
+            </div>
+
+            <!-- Pro -->
+            <div class="glass p-10 text-center border border-blue-400 shadow-lg shadow-blue-500/30">
+                <h3 class="text-3xl font-bold text-blue-400 mb-3">Pro</h3>
+                <p class="text-4xl font-extrabold text-blue-400 mb-6">$29.99 <span class="text-sm text-gray-400">/mes</span></p>
+                <ul class="text-gray-300 mb-6 space-y-2">
+                    <li>100 publicaciones</li>
+                    <li>Scanner avanzado</li>
+                    <li>Ajuste automático</li>
+                    <li>AutoPublisher</li>
+                </ul>
+                <button class="w-full py-3 btn-glow rounded-lg font-semibold">Elegir plan</button>
+            </div>
+
+            <!-- Ultra -->
+            <div class="glass p-10 text-center">
+                <h3 class="text-3xl font-bold mb-3">Ultra</h3>
+                <p class="text-4xl font-extrabold text-blue-400 mb-6">$49.99 <span class="text-sm text-gray-400">/mes</span></p>
+                <ul class="text-gray-300 mb-6 space-y-2">
+                    <li>Publicaciones ilimitadas</li>
+                    <li>IA avanzada</li>
+                    <li>Soporte prioritario</li>
+                    <li>Marketing automation</li>
+                </ul>
+                <button class="w-full py-3 btn-glow rounded-lg font-semibold">Elegir plan</button>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="py-10 text-center text-gray-500 border-t border-gray-800 relative z-10">
+        <p>© 2025 AutoFlux — Powered by PulpoTech</p>
+        <p class="text-sm mt-2">Términos | Privacidad | Contacto</p>
+    </footer>
+
+</body>
+</html>
